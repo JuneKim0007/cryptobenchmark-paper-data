@@ -1,0 +1,34 @@
+macro,value,definition
+\NumCasesReportable,278,cases in the plan after the exclusion
+\NumPairsReportable,146,pairs in the plan after the exclusion
+\NumLatencyPairs,119,operation pairs with both paths in latency
+\NumEnergyWindowsPlanned,"8{,}728","energy windows planned in completed trials (case x trial), excluded pairs left out"
+\NumEnergyWindowsValid,"8{,}516","of those, valid windows (energy.json valid)"
+\NumEnergyWindowsValidPercent,97.6,valid share of planned windows (%)
+\NumEnergyWindowsUsed,"7{,}905","valid energy windows used (the first 30 valid per case), excluded pairs left out"
+\NumEnergyWindowsUsedTopUp,103,"of those, windows from top-up chunks (not in energy.trialsByChunk), measured without the rest of their group"
+\StatsAcrossTrialCovLatencyMedian,0.979,median over latency cases of the across-trial CoV of trial values (%)
+\StatsAcrossTrialCovEnergyMedian,4.01,median over energy cases (>= 3 windows) of the across-trial CoV (%)
+\RQoneMedianRatioLatency,1.09,"median over pairs of median(latency, setup included)/median(setup excluded)"
+\RQoneRatioMaxLatency,2.47,largest latency ratio
+\RQonePairsTestedLatency,119,pairs in the latency comparison (>= 3 trials per path)
+\RQonePairsSlowerLatency,117,pairs significantly costlier with setup included (latency; BH q < 0.05 and |delta| >= 0.147)
+\RQoneMedianRatioEnergy,1.15,"median over pairs of median(energy, setup included)/median(setup excluded)"
+\RQoneRatioMaxEnergy,3.78,largest energy ratio
+\RQonePairsSlowerEnergy,93,pairs significantly costlier with setup included (energy; BH q < 0.05 and |delta| >= 0.147)
+\TrackSpearmanCases,0.991,Spearman rho of case energy vs case latency (n=238 cases with >= 3 windows)
+\TrackPowerMedianW,2.26,"median implied power above idle, energy per op / latency per op (W)"
+\RQtwoOpsComparedLatency,43,operations with >= 2 providers on both paths (latency)
+\RQtwoWinnerChangesLatency,4,operations whose cheapest provider differs between the paths (latency)
+\RQtwoWinsExclAOSLatency,21,"operations won by AOS, setup excluded (latency)"
+\RQtwoWinsExclBConLatency,15,"operations won by BCon, setup excluded (latency)"
+\RQtwoWinsExclBCLatency,7,"operations won by BC, setup excluded (latency)"
+\RQtwoOpsComparedEnergy,43,operations with >= 2 providers on both paths (energy)
+\RQtwoWinnerChangesEnergy,4,operations whose cheapest provider differs between the paths (energy)
+\RQtwoWinsExclAOSEnergy,23,"operations won by AOS, setup excluded (energy)"
+\RQtwoWinsExclBConEnergy,14,"operations won by BCon, setup excluded (energy)"
+\RQtwoWinsExclBCEnergy,6,"operations won by BC, setup excluded (energy)"
+\RQthreeKeyTypes,9,key types in the plan
+\RQthreeKeyTypesTee,9,key types generated in the TEE (plan)
+\RQthreeKeyTypesStrongBox,4,key types generated in StrongBox (plan)
+\RailCpuShareMedianPercent,75.7,median over energy cases of the CPU rails' share of gross window energy (%)
